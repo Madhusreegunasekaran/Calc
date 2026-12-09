@@ -1,0 +1,21 @@
+
+
+.container
+{
+    width: 180px;
+    padding:20px;
+    border: 4px solid rgb(147, 219, 217);
+    gap: 15px;
+    background:linear-gradient(rgb(235, 37, 113),rgb(255, 252, 58),rgb(146, 112, 239));
+    border-radius: 5px ;
+}
+button
+{
+    border:100% solid black;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 100%;
+    width:40px;
+    height:48px;
+    box-shadow: 2px 3px black;
+}
